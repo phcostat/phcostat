@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="155" viewBox="0 0 1100 155">
+<rect width="1100" height="155" rx="16" fill="#101e2d"/>
+<path d="M0 112 Q160 85 300 110 T600 105 T900 100 T1100 112" fill="none" stroke="#b7a17f" stroke-opacity=".3"/>
+<g font-family="Arial,sans-serif">
+<g fill="#e6d2b3" font-size="12" letter-spacing="2"><text x="38" y="38">01 / NORTH AMERICA</text><text x="310" y="38">02 / EUROPE</text><text x="590" y="38">03 / EUROPE</text><text x="860" y="38">04 / ASIA</text></g>
+<g fill="#f1f3f3" font-size="21"><text x="38" y="78">United States 🇺🇸</text><text x="310" y="78">Germany 🇩🇪</text><text x="590" y="78">Italy 🇮🇹</text><text x="860" y="78">Japan 🇯🇵</text></g>
+<g fill="#9cabb5" font-size="11" letter-spacing="1"><text x="38" y="101">CITIES · ROADS · STORIES</text><text x="310" y="101">CULTURE · HISTORY</text><text x="590" y="101">ART · ARCHITECTURE</text><text x="860" y="101">NEW PERSPECTIVES</text></g>
+<text x="38" y="135" fill="#c6b18f" font-size="10" letter-spacing="3">THE ITINERARY IS ALWAYS GROWING  →</text>
+</g></svg>
