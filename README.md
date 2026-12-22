@@ -12,14 +12,23 @@
 
 <br/><br/>
 
+
+<h1 align="center">
+<img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hello!+👋;+I'm+Pedro+Henrique!;" />
+</h1>
+
+<a href="mailto:phcostat@usp.br">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
 **COMPUTER SCIENCE · DATA · AI · TRAVEL · CURIOSITY**
 
 *Building things. Collecting places. Connecting ideas.*
-
 </div>
 
 ---
-
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=phcostat&show_icons=true&theme=tokyonight)
 <table>
 <tr>
 <td width="58%" valign="top">
