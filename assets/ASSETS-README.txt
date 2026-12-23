@@ -1,0 +1,1 @@
+Copy the assets folder into the root of your phcostat profile repository. Includes 8 SVG illustrations and 4 original GIF animations.
