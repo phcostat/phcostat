@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="assets/hero.svg" width="100%" alt="PHCOSTAT — a world in progress"/>
@@ -5,156 +6,357 @@
 <br/>
 
 <a href="https://github.com/phcostat">
-  <img src="https://img.shields.io/badge/GITHUB-@phcostat-101827?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GITHUB-Explore_my_work-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<img src="https://img.shields.io/badge/BASED_IN-BRAZIL-193B36?style=flat-square&logo=googlemaps&logoColor=white" />
-<img src="https://img.shields.io/badge/CURRENT_MODE-EXPLORING-C7A978?style=flat-square" />
+<a href="https://www.linkedin.com/in/pedro-teixeira-12852a2b9/">
+  <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:phcostat@usp.br">
+  <img src="https://img.shields.io/badge/EMAIL-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/BASED_IN-BRAZIL-193B36?style=flat-square&logo=googlemaps&logoColor=white"/>
 
 <br/><br/>
-
 
 <h1 align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hello!+👋;+I'm+Pedro+Henrique!;" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=600&height=70&duration=4000&lines=Hello!+👋;+I'm+Pedro+Henrique!;+Computer+Science+Student+@+USP;Building+ideas+into+reality."/>
 </h1>
 
-<a href="mailto:phcostat@usp.br">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<h3>COMPUTER SCIENCE · SOFTWARE DEVELOPMENT · DATA SCIENCE · AI</h3>
 
-<br/><br/>
-**COMPUTER SCIENCE · DATA · AI · TRAVEL · CURIOSITY**
+<p>
+  <em>Building things. Connecting ideas. Exploring the world.</em>
+</p>
 
-*Building things. Collecting places. Connecting ideas.*
 </div>
 
 ---
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=phcostat&show_icons=true&theme=tokyonight)
+
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="60%" valign="top">
 
-### 01 / THE TRAVELER
+## 01 / ABOUT ME
 
-Hey, I'm **Pedro** — a Computer Science student at the **University of São Paulo (ICMC-USP)**.
+Hey! I'm **Pedro Henrique Teixeira**, a Computer Science undergraduate at the **University of São Paulo (USP)**, studying at **ICMC-USP**.
 
-I'm interested in the intersection of technology and the real world: how data can explain things, how AI can solve meaningful problems, and how software can turn an idea into something people actually use.
+I'm passionate about technology, problem-solving, and understanding how software can transform ideas into practical solutions.
 
-Outside the editor, I'm usually thinking about the next place to visit, following football, or getting lost in a good game.
+My interests lie at the intersection of:
 
-**Current coordinates:** Brazil 🇧🇷  
-**Current mission:** Learn deeply. Build boldly. Explore widely.
+- Software Engineering and application development.
+- Data Science and Machine Learning.
+- Artificial Intelligence and intelligent systems.
+- Algorithms, data structures, and computational problem-solving.
+
+I enjoy learning by building, exploring new technologies, and collaborating with people who are passionate about creating things.
+
+**Currently based in Brazil 🇧🇷**
 
 </td>
-<td width="42%" valign="top">
+<td width="40%" valign="center" align="center">
 
 <img src="assets/route-map.svg" width="100%" alt="Illustrated world map with a travel route"/>
 
+<br/>
+
+<img src="assets/travel-flight.gif" width="90%" alt="Animated airplane traveling around the world"/>
+
 </td>
 </tr>
 </table>
 
-## 02 / THE WORLD IS NOT A CHECKLIST
-
-<img src="assets/destinations.svg" width="100%" alt="Travel destinations and route board"/>
-
-I like the feeling of arriving somewhere unfamiliar: new streets, different languages, unexpected conversations, and the reminder that there's always more to learn.
-
-**Places on the radar:** United States · Germany · Spain · Italy · United Kingdom · Japan
-
-*The map is never finished. That's the point.*
-
-## 03 / SIDE QUESTS
+## 02 / EDUCATION
 
 <table>
 <tr>
-<td width="33%" align="center">
-<img src="assets/football.svg" width="100%" alt="Subtle football-inspired stadium illustration"/>
-<b>FOOTBALL</b><br/>
-<sub>The beautiful game. Always room for one more match.</sub>
-</td>
-<td width="33%" align="center">
-<img src="assets/gaming.svg" width="100%" alt="Retro gaming console illustration"/>
-<b>GAMES</b><br/>
-<sub>World-building, good stories and the occasional side quest.</sub>
-</td>
-<td width="33%" align="center">
-<img src="assets/compass.svg" width="100%" alt="Compass and travel illustration"/>
-<b>TRAVEL</b><br/>
-<sub>New places, new perspectives, better stories.</sub>
-</td>
-</tr>
-</table>
+<td width="65%" valign="top">
 
-## 04 / THE WORKSHOP
+### 🎓 University of São Paulo — USP
 
-I learn by building. These are some projects from my workshop — a mix of mobile development, practical tools and experiments.
+**B.Sc. in Computer Science**
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Institute of Mathematics and Computer Sciences (ICMC-USP)
 
-**[CameraHub](https://github.com/phcostat/app-camera)**  
-A photo capture, cataloging and sharing app built with Ionic and Capacitor.
+2026 – Present
 
-**[CEFoods](https://github.com/phcostat/projetocefoods)**  
-A digital platform for food management and commerce in shared environments.
+Currently developing a strong foundation in Computer Science, with a growing interest in Data Science and Artificial Intelligence.
 
-**[Task Manager](https://github.com/phcostat/gerenciadortarefas)**  
-A task-management application built with Ionic and Angular.
+<br/>
+
+### 💻 CEFET-MG
+
+**Technical Degree in Systems Development**
+
+Federal Center for Technological Education of Minas Gerais
+
+2023 – 2025
+
+Technical education focused on software development, programming, and computational problem-solving.
+
+**Academic Recognition:** Recognized for outstanding academic performance throughout the 2023–2025 high school period.
 
 </td>
-<td width="50%" valign="top">
+<td width="35%" valign="center" align="center">
 
-**[Product Manager](https://github.com/phcostat/gerenciadorproduto)**  
-An application for managing products, categories and related data.
+<img src="https://img.shields.io/badge/USP-ICMC-005A9C?style=for-the-badge" />
 
-**[App Message](https://github.com/phcostat/app-message)**  
-A small app for personalized messages, input validation and feedback.
+<br/><br/>
 
-**[Statle](https://github.com/phcostat/statle)**  
-A CSS experiment — small project, useful practice.
+<img src="https://img.shields.io/badge/CEFET--MG-Systems_Development-193B36?style=for-the-badge"/>
+
+<br/><br/>
+
+<img src="assets/coding-loop.gif" width="100%" alt="Animated programmer working at a computer"/>
 
 </td>
 </tr>
 </table>
+
+## 03 / LEADERSHIP & EXPERIENCE
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,typescript,html,css,angular,ionic,git,github,vscode,linux,mysql&perline=7" alt="Technologies"/>
+<img src="assets/racing-lights.gif" width="55%" alt="Racing lights sequence"/>
 
 </div>
 
-## 05 / CURRENT MISSIONS
+### Formula SAE Electric — EESC-USP Tupã
+
+**External Relations Manager | Gerente de Relações Externas**
+
+As part of a multidisciplinary university engineering team, I contribute to the relationship between the team and its corporate partners, suppliers, and external organizations.
+
+My responsibilities include:
+
+- Managing communication with corporate partners and suppliers.
+- Supporting sponsorship development and partnership renewals.
+- Coordinating external relations and partner engagement.
+- Connecting company requirements with the team's technical departments.
+- Supporting collaboration between engineering, management, and external stakeholders.
+
+This experience has helped me develop communication, negotiation, teamwork, and problem-solving skills in a real engineering environment.
+
+<div align="center">
+
+<img src="assets/formula-sae-loop.gif" width="85%" alt="Formula SAE racing car animation"/>
+
+<sub>Technology is built by people working together.</sub>
+
+</div>
+
+## 04 / THE WORKSHOP — SELECTED PROJECTS
+
+I learn by building. Here are some projects that represent my experience with software development, application design, and practical problem-solving.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📸 [CameraHub](https://github.com/phcostat/app-camera)
+
+A mobile application for photo capture, cataloging, and sharing.
+
+**Technologies:** Ionic · TypeScript · Capacitor
+
+<br/>
+
+### 🍽️ [CEFoods](https://github.com/phcostat/projetocefoods)
+
+A digital platform designed to support food management and commerce in shared environments.
+
+**Focus:** Application development · Business logic
+
+<br/>
+
+### ✅ [Task Manager](https://github.com/phcostat/gerenciadortarefas)
+
+A task-management application developed to organize and manage everyday activities.
+
+**Technologies:** Ionic · Angular · TypeScript
+
+</td>
+<td width="50%" valign="top">
+
+### 📦 [Product Manager](https://github.com/phcostat/gerenciadorproduto)
+
+An application for managing products, categories, and related information.
+
+**Focus:** Data organization · Application development
+
+<br/>
+
+### 💬 [App Message](https://github.com/phcostat/app-message)
+
+A small application exploring personalized messages, input validation, and user feedback.
+
+**Focus:** TypeScript · User interaction
+
+<br/>
+
+### 🎮 [Statle](https://github.com/phcostat/statle)
+
+A CSS-focused experiment and a practical exercise in frontend development.
+
+**Focus:** HTML · CSS
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/phcostat?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+## 05 / TECH STACK & TOOLKIT
+
+Technologies and tools I have worked with throughout my studies and projects.
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,typescript,html,css,mysql"/>
+</p>
+
+### Frameworks & Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=angular,ionic"/>
+</p>
+
+### Tools & Environment
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux"/>
+</p>
+
+### Areas of Interest
+
+<p>
+  <img src="https://img.shields.io/badge/Software_Engineering-1E293B?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Data_Science-1E293B?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Machine_Learning-1E293B?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-1E293B?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Algorithms-1E293B?style=flat-square"/>
+</p>
+
+## 06 / CURRENT MISSIONS
 
 | MISSION | STATUS |
 |:--|:--:|
 | Strengthen Computer Science fundamentals | `IN PROGRESS` |
-| Explore Artificial Intelligence & Machine Learning | `IN PROGRESS` |
-| Build useful software and real projects | `IN PROGRESS` |
+| Improve programming and software engineering skills | `IN PROGRESS` |
+| Explore Data Science and Machine Learning | `IN PROGRESS` |
+| Study Artificial Intelligence and intelligent systems | `IN PROGRESS` |
+| Build practical and meaningful software projects | `ONGOING` |
 | Improve English and communicate globally | `IN PROGRESS` |
-| See more of the world | `ONGOING` |
 
-## 06 / FIELD NOTES
+## 07 / GITHUB INSIGHTS
+
+A snapshot of my public GitHub activity and the technologies used across my repositories.
 
 <div align="center">
 
-<img src="assets/activity.svg" width="100%" alt="Automatically updated public GitHub activity"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=phcostat&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<a href="https://github.com/phcostat?tab=repositories">EXPLORE REPOSITORIES</a>
-&nbsp; · &nbsp;
-<a href="https://github.com/phcostat?tab=stars">BOOKMARKS & INSPIRATION</a>
-&nbsp; · &nbsp;
-<a href="https://www.linkedin.com/in/pedro-teixeira-12852a2b9/">CONNECT ON LINKEDIN</a>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=phcostat&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+<br/><br/>
+
+<img src="assets/activity.svg" width="100%" alt="Automatically updated GitHub activity"/>
 
 </div>
+
+<p align="center">
+  <a href="https://github.com/phcostat?tab=repositories">Repositories</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/phcostat?tab=stars">Stars & Inspiration</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/phcostat">GitHub Profile</a>
+</p>
+
+## 08 / BEYOND THE TERMINAL
+
+Technology is a big part of my life, but curiosity doesn't stop at the screen.
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+<img src="assets/football.svg" width="100%" alt="Football illustration"/>
+
+**FOOTBALL**
+
+<sub>The beautiful game. Always room for one more match.</sub>
+
+</td>
+<td width="33%" align="center">
+
+<img src="assets/gaming.svg" width="100%" alt="Gaming illustration"/>
+
+**GAMING**
+
+<sub>Great stories, immersive worlds, and occasional side quests.</sub>
+
+</td>
+<td width="33%" align="center">
+
+<img src="assets/compass.svg" width="100%" alt="Travel illustration"/>
+
+**TRAVEL**
+
+<sub>New places, new languages, and new perspectives.</sub>
+
+</td>
+</tr>
+</table>
+
+### 🌍 The world is not a checklist
+
+<img src="assets/destinations.svg" width="100%" alt="Travel destinations and route board"/>
+
+<div align="center">
+
+<img src="assets/travel-flight.gif" width="65%" alt="Airplane travel animation"/>
+
+</div>
+
+I love discovering unfamiliar places, experiencing different cultures, and learning from the people I meet along the way.
+
+**Places on my radar:** United States · Germany · Spain · Italy · United Kingdom · Japan
+
+*The map is never finished. That's the point.*
 
 ---
 
 <div align="center">
 
+### LET'S CONNECT
+
+I'm always interested in learning, exchanging ideas, and collaborating on interesting projects.
+
+<br/>
+
+<a href="mailto:phcostat@usp.br">
+  <img src="https://img.shields.io/badge/EMAIL-Contact_me-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="40"/>
+</a>
+<a href="https://www.linkedin.com/in/pedro-teixeira-12852a2b9/">
+  <img src="https://img.shields.io/badge/LINKEDIN-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="40"/>
+</a>
+<a href="https://github.com/phcostat">
+  <img src="https://img.shields.io/badge/GITHUB-Follow_my_work-181717?style=for-the-badge&logo=github&logoColor=white" height="40"/>
+</a>
+
+<br/><br/>
+
 ### THE NEXT CHAPTER IS STILL UNWRITTEN.
 
-*Somewhere between a terminal, a departure gate and a stadium.*
+*Somewhere between a terminal, a departure gate, and a stadium.*
 
 <img src="assets/footer.svg" width="100%" alt="A cinematic night horizon"/>
 
