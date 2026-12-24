@@ -207,6 +207,16 @@ A CSS-focused experiment and a practical exercise in frontend development.
 </tr>
 </table>
 
+### 🔌 Digital Systems — SSC0118 (ICMC-USP)
+
+A 12-part series of digital circuits designed in Quartus, from combinational logic to arithmetic units: [equation solver](https://github.com/phcostat/ssc0118-aula01-equacao) · [reservoir controller](https://github.com/phcostat/ssc0118-aula02-reservatorio) · [robot controller](https://github.com/phcostat/ssc0118-aula03-robo) · [7-segment display](https://github.com/phcostat/ssc0118-aula04-display-7-segmentos) · [1-bit adder](https://github.com/phcostat/ssc0118-aula05-somador-1-bit) · [full adder](https://github.com/phcostat/ssc0118-aula06-somador-completo) · [1-bit subtractor](https://github.com/phcostat/ssc0118-aula07-subtrator-1-bit) · [full subtractor](https://github.com/phcostat/ssc0118-aula08-subtrator-completo) · [two's complement](https://github.com/phcostat/ssc0118-aula09-complemento-2) · [multiplier](https://github.com/phcostat/ssc0118-aula10-multiplicador) · [divider](https://github.com/phcostat/ssc0118-aula11-divisor) · [square root](https://github.com/phcostat/ssc0118-aula12-raiz-quadrada).
+
+**Focus:** Digital logic · Computer architecture fundamentals · Quartus
+
+### 🌱 Open Source
+
+- **[apptwin](https://github.com/Axiki/apptwin)** — contributed a CI check that compiles a TypeScript consumer fixture against the packed package, so broken type declarations get caught before publishing ([PR #5](https://github.com/Axiki/apptwin/pull/5)).
+
 <p align="center">
   <a href="https://github.com/phcostat?tab=repositories">
     <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white"/>
