@@ -213,6 +213,12 @@ A 12-part series of digital circuits designed in Quartus, from combinational log
 
 **Focus:** Digital logic · Computer architecture fundamentals · Quartus
 
+### 🧱 [Data Structures in TypeScript](https://github.com/phcostat/data-structures-ts)
+
+Classic data structures implemented from scratch in TypeScript — generic stack and queue so far, fully tested with CI, with BST, hash table, heap, and graphs on the roadmap.
+
+**Focus:** Algorithms · Data structures · TypeScript
+
 ### 🌱 Open Source
 
 - **[apptwin](https://github.com/Axiki/apptwin)** — contributed a CI check that compiles a TypeScript consumer fixture against the packed package, so broken type declarations get caught before publishing ([PR #5](https://github.com/Axiki/apptwin/pull/5)).
