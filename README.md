@@ -215,7 +215,7 @@ A 12-part series of digital circuits designed in Quartus, from combinational log
 
 ### 🧱 [Data Structures in TypeScript](https://github.com/phcostat/data-structures-ts)
 
-Classic data structures implemented from scratch in TypeScript — generic stack, queue, binary search tree, self-balancing AVL tree, hash table with separate chaining, binary heap / priority queue, a graph with BFS/DFS, and a weighted graph with Dijkstra shortest path so far, fully tested with CI, with union-find and a trie on the roadmap.
+Classic data structures implemented from scratch in TypeScript — generic stack, queue, binary search tree, self-balancing AVL tree, hash table with separate chaining, binary heap / priority queue, a graph with BFS/DFS, a weighted graph with Dijkstra shortest path, and union-find with path compression (Kruskal MST in the tests) so far, fully tested with CI, with a trie on the roadmap.
 
 **Focus:** Algorithms · Data structures · TypeScript
 
